@@ -1,10 +1,10 @@
-Welcome to the JamfProScripts wiki!
+## Welcome to the JamfProScripts wiki!
 
 
 Please see the folder and script break down below. 
 
 
-### ****Sections:****
+# ****Sections:****
 
 **Extension Attributes:**
 
